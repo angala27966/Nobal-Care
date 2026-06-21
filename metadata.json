@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Nobal Care - Nursing \u0026 Old Age Home",
+  "description": "Premium Care \u0026 Free Charity Wing Social Enterprise under 50/50 Cross-Subsidy Model in Lahore, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
